@@ -9,7 +9,6 @@ Este projeto registra a apresentação da minha turma no **Mundo SENAI 2026**, e
 
 O link publicado abre a apresentação no navegador. O segundo link abre o arquivo-fonte `index.html` na pasta `apresentacao`, usando um caminho relativo ao README.
 
-> Para o link do repositório funcionar, mantenha `apresentacao/index.html` dentro deste repositório, com esse nome e essa capitalização.
 
 ## Sobre a apresentação
 
